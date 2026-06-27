@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GANTI FILE INI DENGAN FOTO BONSAMP KAMU (splash_bg.png) -->
+<!-- Letakkan file splash_bg.png di folder res/drawable/ -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#0d1a3a"
+        android:endColor="#0a0d14"
+        android:angle="90" />
+</shape>

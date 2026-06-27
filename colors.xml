@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background layers -->
+    <color name="bg_darkest">#0A0D14</color>
+    <color name="bg_dark">#0D1120</color>
+    <color name="bg_card">#111827</color>
+    <color name="bg_toolbar">#0A0E18</color>
+
+    <!-- Brand -->
+    <color name="blue_primary">#2196F3</color>
+    <color name="blue_dark">#1976D2</color>
+    <color name="blue_dim">#1A2540</color>
+
+    <!-- Text -->
+    <color name="text_primary">#E8EAF0</color>
+    <color name="text_secondary">#8892A4</color>
+    <color name="text_muted">#5A6A8A</color>
+    <color name="text_dimmer">#3A4A6A</color>
+
+    <!-- Borders -->
+    <color name="border">#1E2540</color>
+    <color name="border_dark">#131929</color>
+    <color name="border_row">#1A2035</color>
+
+    <!-- Status -->
+    <color name="online_green">#22C55E</color>
+    <color name="exit_red">#E05555</color>
+    <color name="ping_good">#22C55E</color>
+    <color name="ping_mid">#F59E0B</color>
+    <color name="ping_bad">#EF4444</color>
+    <color name="fav_yellow">#F59E0B</color>
+
+    <!-- Tag colors -->
+    <color name="tag_update">#2196F3</color>
+    <color name="tag_event">#22C55E</color>
+    <color name="tag_info">#F59E0B</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+
+    <!-- Nav selected -->
+    <color name="nav_selected_bg">#141C2E</color>
+    <color name="nav_hover">#111827</color>
+</resources>

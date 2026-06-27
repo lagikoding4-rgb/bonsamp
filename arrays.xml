@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="voice_modes">
+        <item>Push To Talk</item>
+        <item>Voice Activation</item>
+        <item>Always On</item>
+    </string-array>
+    <string-array name="voice_quality">
+        <item>High (20kbps)</item>
+        <item>Medium (12kbps)</item>
+        <item>Low (8kbps)</item>
+    </string-array>
+    <string-array name="gamemodes">
+        <item>All Gamemodes</item>
+        <item>Roleplay</item>
+        <item>Deathmatch</item>
+        <item>Race</item>
+        <item>Stunt</item>
+        <item>Freeroam</item>
+    </string-array>
+</resources>

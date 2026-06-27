@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_darkest"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📰  NEWS"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- News card 1 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="@drawable/bg_card"
+        android:padding="12dp" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="64dp" android:layout_height="60dp"
+            android:gravity="center" android:text="🚗" android:textSize="28sp"
+            android:background="@color/bg_card"/>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="UPDATE" android:textColor="@color/blue_primary"
+                android:textSize="9sp" android:fontFamily="sans-serif-medium" android:letterSpacing="0.1"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Update Client v1.2.0" android:textColor="@color/text_primary"
+                android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Perbaikan bug, peningkatan performa, dan fitur baru untuk pengalaman bermain yang lebih baik!"
+                android:textColor="@color/text_muted" android:textSize="11sp"
+                android:layout_marginTop="3dp" android:maxLines="2"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="02 June 2024" android:textColor="@color/text_dimmer"
+                android:textSize="10sp" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- News card 2 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="@drawable/bg_card"
+        android:padding="12dp" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="64dp" android:layout_height="60dp"
+            android:gravity="center" android:text="⭐" android:textSize="28sp"
+            android:background="@color/bg_card"/>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="EVENT" android:textColor="@color/online_green"
+                android:textSize="9sp" android:fontFamily="sans-serif-medium" android:letterSpacing="0.1"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Double XP Weekend" android:textColor="@color/text_primary"
+                android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Dapatkan XP 2x lipat di setiap hari Sabtu dan Minggu selama bulan Juni!"
+                android:textColor="@color/text_muted" android:textSize="11sp"
+                android:layout_marginTop="3dp" android:maxLines="2"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="31 May 2024" android:textColor="@color/text_dimmer"
+                android:textSize="10sp" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- News card 3 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="@drawable/bg_card"
+        android:padding="12dp">
+        <TextView android:layout_width="64dp" android:layout_height="60dp"
+            android:gravity="center" android:text="🔧" android:textSize="28sp"
+            android:background="@color/bg_card"/>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="INFO" android:textColor="@color/fav_yellow"
+                android:textSize="9sp" android:fontFamily="sans-serif-medium" android:letterSpacing="0.1"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Maintenance Server" android:textColor="@color/text_primary"
+                android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Server akan maintenance rutin setiap hari Selasa pukul 09:00 - 11:00 WIB."
+                android:textColor="@color/text_muted" android:textSize="11sp"
+                android:layout_marginTop="3dp" android:maxLines="2"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="28 May 2024" android:textColor="@color/text_dimmer"
+                android:textSize="10sp" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

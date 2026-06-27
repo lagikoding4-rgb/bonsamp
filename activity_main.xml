@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@color/bg_darkest">
+
+    <!-- ===== SIDEBAR ===== -->
+    <LinearLayout
+        android:id="@+id/sidebar"
+        android:layout_width="170dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/bg_dark"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+        <!-- LOGO -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="20dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BON"
+                android:textColor="@color/text_primary"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SAMP"
+                android:textColor="@color/blue_primary"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black" />
+        </LinearLayout>
+
+        <!-- NAV ITEMS -->
+        <LinearLayout android:id="@+id/nav_home" style="@style/NavItem">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/ic_menu_compass" android:colorFilter="@color/text_secondary" android:contentDescription="@null"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nav_home" style="@style/NavItemText" android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/nav_play" style="@style/NavItem">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/ic_media_play" android:colorFilter="@color/text_secondary" android:contentDescription="@null"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nav_play" style="@style/NavItemText" android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/nav_servers" style="@style/NavItem">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/ic_menu_share" android:colorFilter="@color/text_secondary" android:contentDescription="@null"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nav_servers" style="@style/NavItemText" android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/nav_news" style="@style/NavItem">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/ic_menu_info_details" android:colorFilter="@color/text_secondary" android:contentDescription="@null"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nav_news" style="@style/NavItemText" android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/nav_download" style="@style/NavItem">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/stat_sys_download" android:colorFilter="@color/text_secondary" android:contentDescription="@null"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nav_download" style="@style/NavItemText" android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/nav_settings" style="@style/NavItem">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/ic_menu_manage" android:colorFilter="@color/text_secondary" android:contentDescription="@null"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nav_settings" style="@style/NavItemText" android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- SPACER -->
+        <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+        <!-- EXIT -->
+        <LinearLayout android:id="@+id/nav_exit" style="@style/NavItem">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/ic_lock_power_off" android:colorFilter="@color/exit_red" android:contentDescription="@null"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nav_exit" style="@style/NavItemText" android:textColor="@color/exit_red" android:layout_marginStart="10dp"/>
+        </LinearLayout>
+
+        <!-- Right border line -->
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/border" android:layout_gravity="end"/>
+
+    </LinearLayout>
+
+    <!-- ===== CONTENT AREA ===== -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@color/bg_darkest" />
+
+</LinearLayout>

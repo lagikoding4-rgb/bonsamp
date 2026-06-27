@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_darkest">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/bg_dark"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+        <Button
+            android:id="@+id/btn_back"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="← Kembali"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:background="@drawable/bg_btn_outline"
+            android:layout_marginEnd="12dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DOWNLOAD"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.08"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- HEADER -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="⬇" android:textSize="22sp" android:textColor="@color/blue_primary"
+                    android:layout_marginEnd="10dp"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Downloading Update"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:fontFamily="sans-serif-medium"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Please wait while we download the latest data"
+                        android:textColor="@color/text_muted"
+                        android:textSize="11sp"
+                        android:layout_marginTop="2dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- MAIN PROGRESS CARD -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <!-- Circle ring (ProgressBar) -->
+                <FrameLayout
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_marginEnd="16dp">
+
+                    <ProgressBar
+                        android:id="@+id/progress_ring"
+                        style="@android:style/Widget.ProgressBar.Horizontal"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:progressDrawable="@drawable/progress_ring"
+                        android:max="100"
+                        android:progress="68"/>
+
+                    <TextView
+                        android:id="@+id/tv_pct"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="68%"
+                        android:textColor="@color/blue_primary"
+                        android:textSize="20sp"
+                        android:fontFamily="sans-serif-black"/>
+                </FrameLayout>
+
+                <!-- Meta info -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Downloading files..."
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        android:fontFamily="sans-serif-medium"
+                        android:layout_marginBottom="4dp"/>
+
+                    <TextView
+                        android:id="@+id/tv_size"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="18.45 MB / 27.12 MB"
+                        android:textColor="@color/text_muted"
+                        android:textSize="12sp"
+                        android:layout_marginBottom="10dp"/>
+
+                    <ProgressBar
+                        android:id="@+id/progress_main"
+                        style="@android:style/Widget.ProgressBar.Horizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="6dp"
+                        android:progressDrawable="@drawable/progress_bar"
+                        android:max="100"
+                        android:progress="68"/>
+
+                    <TextView
+                        android:id="@+id/tv_speed"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="3.25 MB/s"
+                        android:textColor="@color/blue_primary"
+                        android:textSize="12sp"
+                        android:gravity="end"
+                        android:fontFamily="sans-serif-medium"
+                        android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- FILES CARD -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="14dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="FILE PROGRESS"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.08"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- File 1 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:paddingBottom="10dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                        android:text="🎮  Game resources" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    <LinearLayout android:layout_width="120dp" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <ProgressBar android:id="@+id/progress1" style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="match_parent" android:layout_height="3dp"
+                            android:progressDrawable="@drawable/progress_bar" android:max="100" android:progress="68"/>
+                        <TextView android:id="@+id/tv1_size" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="12.45 MB / 18.30 MB"
+                            android:textColor="@color/text_dimmer" android:textSize="9sp" android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv1_pct" android:layout_width="40dp" android:layout_height="wrap_content"
+                        android:text="68%" android:textColor="@color/blue_primary" android:textSize="12sp"
+                        android:fontFamily="sans-serif-medium" android:gravity="end"/>
+                </LinearLayout>
+
+                <!-- File 2 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:paddingBottom="10dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                        android:text="📦  Models &amp; Textures" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    <LinearLayout android:layout_width="120dp" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <ProgressBar android:id="@+id/progress2" style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="match_parent" android:layout_height="3dp"
+                            android:progressDrawable="@drawable/progress_bar" android:max="100" android:progress="68"/>
+                        <TextView android:id="@+id/tv2_size" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="8.23 MB / 12.10 MB"
+                            android:textColor="@color/text_dimmer" android:textSize="9sp" android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv2_pct" android:layout_width="40dp" android:layout_height="wrap_content"
+                        android:text="68%" android:textColor="@color/blue_primary" android:textSize="12sp"
+                        android:fontFamily="sans-serif-medium" android:gravity="end"/>
+                </LinearLayout>
+
+                <!-- File 3 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:paddingBottom="10dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                        android:text="🔊  Sounds" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    <LinearLayout android:layout_width="120dp" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <ProgressBar android:id="@+id/progress3" style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="match_parent" android:layout_height="3dp"
+                            android:progressDrawable="@drawable/progress_bar" android:max="100" android:progress="66"/>
+                        <TextView android:id="@+id/tv3_size" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="6.12 MB / 9.25 MB"
+                            android:textColor="@color/text_dimmer" android:textSize="9sp" android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv3_pct" android:layout_width="40dp" android:layout_height="wrap_content"
+                        android:text="66%" android:textColor="@color/blue_primary" android:textSize="12sp"
+                        android:fontFamily="sans-serif-medium" android:gravity="end"/>
+                </LinearLayout>
+
+                <!-- File 4 -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                        android:text="📜  Scripts" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    <LinearLayout android:layout_width="120dp" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <ProgressBar android:id="@+id/progress4" style="@android:style/Widget.ProgressBar.Horizontal"
+                            android:layout_width="match_parent" android:layout_height="3dp"
+                            android:progressDrawable="@drawable/progress_bar" android:max="100" android:progress="67"/>
+                        <TextView android:id="@+id/tv4_size" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="4.32 MB / 6.45 MB"
+                            android:textColor="@color/text_dimmer" android:textSize="9sp" android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tv4_pct" android:layout_width="40dp" android:layout_height="wrap_content"
+                        android:text="67%" android:textColor="@color/blue_primary" android:textSize="12sp"
+                        android:fontFamily="sans-serif-medium" android:gravity="end"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Please do not close the application."
+                android:textColor="@color/text_dimmer"
+                android:textSize="11sp"
+                android:fontStyle="italic"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:layout_width_="match_parent"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
